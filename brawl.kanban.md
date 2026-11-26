@@ -6,17 +6,17 @@
 
 ## To Do
 
-#### Planera och skriv dina kort
-<!-- id: task-1793100000001-1 -->
-planering.md: ditt spel, planen och dina kort. Lägg in korten här. Visa läraren innan du skriver kod
-<!-- priority: critical -->
-<!-- source: planering.md:1 -->
-
 #### Krav: spelet börjar
 <!-- id: task-1793100000002-2 -->
 namnet frågas efter, båda har HP och startvärdena syns. För stort för ett pass, dela upp det i dina egna kort
 <!-- priority: high -->
 <!-- source: main.py:1 -->
+
+#### Planera och skriv dina kort
+<!-- id: task-1793100000001-1 -->
+planering.md: ditt spel, planen och dina kort. Lägg in korten här. Visa läraren innan du skriver kod
+<!-- priority: critical -->
+<!-- source: planering.md:1 -->
 
 #### Krav: kampen
 <!-- id: task-1793100000003-3 -->

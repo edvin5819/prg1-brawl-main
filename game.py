@@ -8,8 +8,11 @@ screen = pygame.display.set_mode((800, 600))
 pygame.display.set_caption("Mitt första spel")
 
 # Färger
-WHITE = (255, 255, 255)
-BLUE = (0, 100, 255)
+VIT = (255, 255, 255)
+BLÅ = ( 0, 100, 255)
+RÖD = (255, 0, 0)
+SVART = (0, 0, 0)
+GRÖN = (0, 255, 0)
 
 # Spelarens position
 x = 375
@@ -39,10 +42,10 @@ while running:
     
     
     # Rita bakgrund
-    screen.fill(WHITE)
+    screen.fill(VIT)
 
     # Rita spelaren
-    pygame.draw.rect(screen, BLUE, (x, y, 50, 50))
+    pygame.draw.rect(screen, BLÅ, (x, y, 50, 50))
 
     # Uppdatera skärmen
     pygame.display.flip()
